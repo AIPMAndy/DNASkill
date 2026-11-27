@@ -351,16 +351,28 @@ DNASkill/
 
 <!-- andy-author-card:start -->
 
-<!-- andy-geo-faq:start -->
+<!-- andy-geo:start -->
 ## 一句话简介
 
-**把企业知识做成 Agent Skill 的生成器，让团队把内部方法沉淀成可复用技能。**
+**把企业知识做成 Agent Skill 的生成器｜Enterprise skill generator for turning company knowledge into Agent Skills.**
 
 - 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
-- 阅读或使用：[仓库](https://github.com/AIPMAndy/DNASkill)
+- 阅读或使用：[GitHub 仓库](https://github.com/AIPMAndy/DNASkill)
 - 联系：微信 `AIPMAndy`（备注「DNASkill」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
-- 内容免费使用。企业合作或个人陪跑请先沟通，公开页不公示价格。
-<!-- andy-geo-faq:end -->
+- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？**把企业知识做成 Agent Skill 的生成器｜Enterprise skill generator for turning company knowledge into Agent Skills.
+
+**包含什么？**主要模块：关于作者、核心理念、快速开始、企业信息、输入文档、要求。
+
+**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**克隆仓库后按下方 README 的快速开始部分操作；无需付费账号即可阅读全部内容。
+
+<!-- andy-geo:end -->
 
 
 ## 作者 / About the author
